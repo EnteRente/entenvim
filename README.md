@@ -1,7 +1,6 @@
 # Entenvim
 
-A modular Neovim 0.13 configuration. Editing, diagnostics, LSP completion, and
-highlighting with bundled parsers work without downloading plugins.
+My Neovim 0.13 configuration. Nothing wild, I'm just trying out some stuff for my workflow.
 
 ## Theme
 
